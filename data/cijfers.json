@@ -1,10 +1,10 @@
 {
   "$comment": "Kerncijfers uit de Leja-graph van bimforce (decision-1790801598578-9). Alleen aantallen, nooit inhoud. Geschreven door tools/site/cijfers.mjs in leja-brain (dagelijkse timer op Hermes).",
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "in_gebruik_sinds": "2026-02",
   "sessies": 968,
-  "geheugenfragmenten": 17953,
-  "beslissingen": 478,
+  "geheugenfragmenten": 17970,
+  "beslissingen": 479,
   "inzichten": 346,
   "fouten": 106,
   "kennisartikelen": 241,
